@@ -2,11 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
-/* @theme {
+@theme {
   --color-schoolbus-yellow-500: #f5a500;
   --color-midnight-blue-500: #142143;
   --color-light-grey-500: #e4e4e4;
   --color-sky-blue-500: #1a5d94;
   --color-white: #ffffff;
   --color-black: #000000;
-} */
+}
